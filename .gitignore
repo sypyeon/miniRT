@@ -6,3 +6,5 @@ libft/.vscode/
 obj/
 miniRT
 .idea/
+*.o
+libft/bonus

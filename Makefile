@@ -1,5 +1,5 @@
 CC			=	cc
-CFLAGS		=	-Wall -Wextra -Werror -g
+CFLAGS		=	-Wall -Wextra -Werror -g -std=gnu17
 NAME		=	miniRT
 MLXLIB		=	-Lminilibx-linux -lmlx -lX11 -lXext -lm
 INCLUDES	=	-I./includes -I./libft -I./minilibx-linux
@@ -63,7 +63,7 @@ $(OBJS_DIR)/%.o : %.c
 	$(CC) $(CFLAGS) $(INCLUDES) -o $@ -c $<
 
 $(MLX) :
-	@make -C $(MLXDIR)
+	@make -C $(MLXDIR) CC="gcc -std=gnu17"
 
 $(LIBFT) :
 	@make -C $(LIBFTDIR) all
