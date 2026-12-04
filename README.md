@@ -2,9 +2,9 @@
 
 # miniRT
 
-A ray tracer written in C using MiniLibX. Renders 3D scenes defined in `.rt` files. 42 Seoul team project — 2 contributors.
+A ray tracer written in C using MiniLibX. Renders 3D scenes defined in `.rt` files. 42 Gyeongsan team project — 2 contributors.
 
-<!-- Add a rendered screenshot here -->
+![miniRT render](docs/screenshot.png)
 
 ## Features
 
